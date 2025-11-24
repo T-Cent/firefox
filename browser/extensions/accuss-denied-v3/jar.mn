@@ -1,0 +1,5 @@
+browser.jar:
+    builtin-addons/accuss-denied-v3/manifest.json (manifest.json)
+    builtin-addons/accuss-denied-v3/popup/ (popup/**)
+    builtin-addons/accuss-denied-v3/dist/ (dist/**)
+    builtin-addons/accuss-denied-v3/icons/ (icons/**)

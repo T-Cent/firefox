@@ -1,0 +1,47 @@
+{
+  "manifest_version": 2,
+  "name": "AccUsS Denied",
+  "description": "A privacy focused extension",
+  "version": "1.1",
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "accuss-denied@theeighthfloor.org",
+      "strict_min_version": "88.0a1"
+    }
+  },
+
+  "icons": {
+    "16": "icons/privacy-svgrepo-com.svg",
+    "48": "icons/privacy-svgrepo-com.svg",
+    "96": "icons/privacy-svgrepo-com.svg"
+  },
+
+  "browser_action": {
+    "default_icon": {
+      "48": "icons/privacy-svgrepo-com.svg",
+      "96": "icons/privacy-svgrepo-com.svg"
+    },
+    "default_title": "AccusS Denied",
+    "default_popup": "popup/popup.html"
+  },
+
+  "background": {
+    "scripts": ["dist/background.js"]
+  },
+
+  "content_scripts": [
+    { "matches": ["<all_urls>"], "js": ["dist/content_script.js"] }
+  ],
+
+  "permissions": [
+    "activeTab",
+    "webNavigation",
+    "webRequest",
+    "webRequestBlocking",
+    "contextMenus",
+    "storage",
+    "<all_urls>",
+    "https://observatory-api.mdn.mozilla.net/*"
+  ]
+}

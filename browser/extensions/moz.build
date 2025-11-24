@@ -5,6 +5,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 DIRS += [
+    "accuss-denied-v3",
     "data-leak-blocker",
     "formautofill",
     "ipp-activator",

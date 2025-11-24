@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+    <main class="popup">
+        <header class="popup__header">
+            <div class="logo" aria-hidden="true">
+                <svg class="logo__stop" viewBox="0 0 64 64" focusable="false">
+                    <path class="logo__shape" d="M24 2h16l22 22v16l-22 22H24L2 40V24z" />
+                    <path class="logo__shape-inner" d="M25.5 6h13l19.5 19.5v13L38.5 58h-13L6 38.5v-13z" />
+                    <text class="logo__text"
+                          x="32"
+                          y="33"
+                          text-anchor="middle"
+                          dominant-baseline="middle">AccUSs</text>
+                </svg>
+            </div>
+            <div class="header-text">
+                <h1 class="app-name">acUsS denied</h1>
+                <p class="tagline">Suspicious content blocked for your safety.</p>
+            </div>
+        </header>
+
+        <section class="popup__site">
+            <span class="section-label">Current site</span>
+            <div class="site-row">
+                <!-- Your JS can overwrite this text with the real hostname -->
+                <span id="site-host" class="site-host"></span>
+                <span id="danger-level" class="badge badge--danger">High risk</span>
+            </div>
+            <p id="site-message">
+                Ad blocking is active
+            </p>
+            <button id="adblocking" class="btn btn-secondary" title="Ghostery's ad blocker">Disable ad blocking</button>
+        </section>
+
+        <section class="popup__security-info">
+            <h2>Security Details</h2>
+            <div class="security-row">
+                <span class="security-label">Safety:</span>
+                <span id="unsafe"></span>
+            </div>
+            <div class="security-row">
+                <span class="security-label">IP Address:</span>
+                <span id="ip-addr"></span>
+            </div>
+            <div class="security-row">
+                <span class="security-label">Phishing:</span>
+                <span id="phishing"></span>
+            </div>
+            <div class="security-row">
+                <span class="security-label">Malware:</span>
+                <span id="malware"></span>
+            </div>
+            <div class="security-row">
+                <span class="security-label">Spamming:</span>
+                <span id="spamming"></span>
+            </div>
+            <div class="security-row">
+                <span class="security-label">Risk score:</span>
+                <span id="risk-score"></span>
+            </div>
+        </section>
+
+
+        <section class="popup__actions">
+            <button id="observatory-btn"
+                    class="btn btn-secondary"
+                    title="MDN's URI validator">
+                Check with HTTP Observatory
+            </button>
+
+            <button id="mail-btn"
+                    class="btn btn-secondary"
+                    title="Mail us">
+                Report unsafe website
+            </button>
+        </section>
+
+        <section class="popup__footer">
+            <button id="theme-btn"
+                    class="theme-toggle"
+                    type="button"
+                    title="Switch between light and dark themes"
+                    aria-pressed="false"
+                    data-mode="dark">
+                <span class="theme-toggle__icon" aria-hidden="true">
+                    <svg class="theme-toggle__svg theme-toggle__svg--sun" viewBox="0 0 24 24" focusable="false">
+                        <circle cx="12" cy="12" r="5" />
+                        <g>
+                            <line x1="12" y1="2" x2="12" y2="5" />
+                            <line x1="12" y1="19" x2="12" y2="22" />
+                            <line x1="4.22" y1="4.22" x2="6.34" y2="6.34" />
+                            <line x1="17.66" y1="17.66" x2="19.78" y2="19.78" />
+                            <line x1="2" y1="12" x2="5" y2="12" />
+                            <line x1="19" y1="12" x2="22" y2="12" />
+                            <line x1="4.22" y1="19.78" x2="6.34" y2="17.66" />
+                            <line x1="17.66" y1="6.34" x2="19.78" y2="4.22" />
+                        </g>
+                    </svg>
+                    <svg class="theme-toggle__svg theme-toggle__svg--moon" viewBox="0 0 24 24" focusable="false">
+                        <path d="M21 14.5A8.5 8.5 0 0 1 9.5 3a8.5 8.5 0 1 0 11.5 11.5Z" />
+                    </svg>
+                </span>
+                <span class="theme-toggle__track" aria-hidden="true">
+                    <span class="theme-toggle__thumb"></span>
+                </span>
+                <span class="theme-toggle__label">Dark mode</span>
+            </button>
+            <span class="footer-text">Protected by <strong>acUsS denied</strong></span>
+        </section>
+    </main>
+
+    <script src="../dist/popup.js"></script>
+</body>
+</html>
